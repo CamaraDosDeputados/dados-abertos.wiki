@@ -1,6 +1,6 @@
 # Wiki do Dados Abertos da Câmara
 
-Este wiki é um espaço livre para os usuários do **Dados Abertos** da Câmara escreverem sobre _o que_ fazem com os dados e _de que maneiras_. São muito bem vindas todas as dicas, orientações e discussões sobre o uso dos [[dados da Câmara|Dados]] com algoritmos, [[ferramentas|Ferramentas]], [[linguagens de programação|Linguagens]], [[bibliotecas|Bibliotecas]] e [[aplicativos|Aplicativos]], e mesmo a [[utilização cotidiana|Uso]] das informações fora do aspecto tecnológico.
+Este wiki é um espaço livre para os usuários do **Dados Abertos** da Câmara escreverem sobre _o que_ fazem com os dados e _de que maneiras_. São muito bem vindas todas as dicas, orientações e discussões sobre o uso dos [[dados da Câmara|Dados]] com algoritmos, [[ferramentas|Ferramentas]], [[linguagens de programação|Linguagens]], [[bibliotecas|Linguagens]] e [[aplicativos|Aplicativos]], e mesmo a [[utilização cotidiana|Uso]] das informações fora do aspecto tecnológico.
 
 
 ## Quem pode escrever aqui? ##
