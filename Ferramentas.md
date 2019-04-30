@@ -7,6 +7,9 @@ http://sheets.google.com
 Parte do chamado "GSuite", a planilha eletrônica online do Google tem funções para importação de arquivos CSV diretamente da web e de dados em XML fornecidos por uma API. Tem um bom conjunto de funções "de banco de dados", e uma delas em particular, `QUERY()`, permite usar nas tabelas a _Google Query Language_, uma versão simplificada da linguagem SQL.  Novas funções e extensões podem ser criadas com a linguagem "GScript", um Javascript resumido. 
 
 
+### PowerBI
+
+
 ### VisiData
 http://visidata.org
 
