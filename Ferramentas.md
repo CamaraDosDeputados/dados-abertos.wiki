@@ -10,6 +10,10 @@ Parte do chamado "GSuite", a planilha eletrônica online do Google tem funções
 ### PowerBI
 
 
+### Qlik Sense
+
+
+
 ### VisiData
 http://visidata.org
 
