@@ -33,7 +33,7 @@ _Especificado - previsão de lançamento até dez/2019_
 _Especificado - previsão de lançamentos entre dez/2019 e jul/2020_
 
 ## Emendas ao Orçamento Geral da União
-_Especificado - previsão de lançamento até dez/2020
+_Especificado - previsão de lançamento até dez/2020_
 
 ## Atualizações
 _Especificado - sem previsão_
