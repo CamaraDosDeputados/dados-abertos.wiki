@@ -9,13 +9,13 @@ _Implementado - jun/2017_
 _Implementado - jun/2017_
 
 ## Partidos
-_Implementado - jun/2017
+_Implementado - jun/2017_
 
 ## Blocos
-_ Implementado - jun/2017
+_Implementado - jun/2017_
 
 ## Órgãos
-_Implementado - jun/2017
+_Implementado - jun/2017_
 
 ## Frentes
 _Implementado - abril/2019_
