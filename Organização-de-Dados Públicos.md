@@ -173,8 +173,7 @@ Gostaria de agradecer também ao Frederico Oliveira de Paula, da CGU, pelo pront
 
  - Início - Portal da transparência - Dados do Portal Você pode baixar os dados do Portal da Transparência para fazer seus próprios cruzamentos, gráficos e…www.portaldatransparencia.gov.br
  - Bem vindo - Portal Brasileiro de Dados Abertos - A ANP deu início hoje (3/12) a uma consulta pública, disponível por 90 dias, que busca receber dos cidadãos…dados.gov.br
- - Dataset - Django REST framework
-"count": 9, "next": null, "previous": null, "results": [ { "author_name": "Álvaro Justen", "author_url"…brasil.io
+ - brasil.io - https://brasil.io/api/datasets
 Dados Abertos da Câmara dos Deputados
 - Lista com identificadores e informações diversas sobre as reuniões, sessões, audiências, seminários e outros eventos…dadosabertos.camara.leg.br
  - Serviços de Dados Abertos - Veja também a descrição dos recursos em Swagger UI .legis.senado.gov.br
